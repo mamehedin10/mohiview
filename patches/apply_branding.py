@@ -19,7 +19,7 @@ COMPANY = "Brandivo Labs"
 SERVER = "remote.brandivolabs.com"
 KEY = "6SnjPxxIqKEigkVh5oyLOdybN985sLKctewuicFufxg="
 WEBSITE = "https://github.com/mamehedin10/mohiview"
-PORTAL = "https://remote.brandivolabs.com"
+PORTAL = "https://remote.brandivolabs.com:21114"  # portal moved to the hishabik box on 1 Dec 2026; 443 there answers nothing
 # Two centred lines: one line wraps unevenly in the narrow left pane.
 CREDIT_LINES = ("Proudly Improved by", "Mohibullah Mehedi")
 DART_NEWLINE = chr(92) + "n"

@@ -1,7 +1,7 @@
 #!/bin/bash
 # MohiView for Mac - collect the logs needed when MohiView closes by itself.
 #
-#   curl -fsSL https://remote.brandivolabs.com/mac-diag.sh | bash
+#   curl -fsSL https://remote.brandivolabs.com:21114/mac-diag.sh | bash
 #
 # Read-only: changes nothing on this Mac and uploads nothing. The report is
 # saved to the Desktop and copied to the clipboard. During a MohiView session

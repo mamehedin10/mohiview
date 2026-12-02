@@ -1,7 +1,7 @@
 #!/bin/bash
 # MohiView for Mac - installer.
 #
-#   curl -fsSL https://remote.brandivolabs.com/mac.sh | bash
+#   curl -fsSL https://remote.brandivolabs.com:21114/mac.sh | bash
 #
 # Downloads the latest MohiView DMG for this Mac from GitHub, checks its
 # SHA-256, installs it to /Applications, opens the permission settings and
